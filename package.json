@@ -1,0 +1,10 @@
+{
+  "name": "trading-advisor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "TradeSage — Personal AI trading advisor",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "yahoo-finance2": "^2.13.3"
+  }
+}
